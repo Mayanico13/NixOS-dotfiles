@@ -45,7 +45,7 @@
   services.awww.enable = true;
 
   imports = [
-    ./hyprland.nix
+    ./hyprland
     ./kitty.nix
     ./rofi.nix
     ./waybar.nix
