@@ -36,7 +36,7 @@ jobs:
             ```
       - name: Wait for Checks & Merge
         run: |
-          sleep 60
+          sleep 100
           gh pr checks "$PR" --watch --fail-fast
           gh pr merge --rebase --delete-branch "$PR"
         env:
